@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Document Title -->
+    <title>Agence immobilière</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/png" href="favicon1.png">
+
+    <!-- CSS Files -->
+    <!--==== Google Fonts ====-->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200,200,200,500,600,700" rel="stylesheet">
+
+    <!--==== Bootstrap css file ====-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!--==== Font-Awesome css file ====-->
+    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+
+    <!-- Owl Carusel css file -->
+    <link rel="stylesheet" href="assets/plugins/owl-carousel/owl.carousel.min.css">
+
+    <!-- ====video poppu css==== -->
+    <link rel="stylesheet" href="assets/plugins/Magnific-Popup/magnific-popup.css">
+
+    <!--==== Style css file ====-->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--==== Responsive css file ====-->
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!--==== Custom css file ====-->
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <!--==== Animation ====-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+<style>
+        .row {
+            display: -ms-flexbox;
+            display: flex;
+            -ms-flex-wrap: wrap;
+            flex-wrap: wrap;
+            margin-right: -15px;
+            margin-left: -15px;
+            align-items: center;
+            color:black;
+            
+        }
+
+        .p{
+            color: black;
+        }
+        
+        .with-divider{
+            font-weight: italic;
+        }
+        .with-divider::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 5px;
+            background-color: rgba(240, 136, 67, 0.418);
+            /* Couleur de la barre */
+            margin-top: 10px;
+            
+        }
+        .active{
+            font-weight: italic;
+        }
+        .active::after {
+            content: "";
+            display: block;
+            width: 40px;
+            height: 5px;
+            background-color: rgba(177, 157, 48, 0.562);
+            /* Couleur de la barre */
+            }
+        .main-menu-wrap {
+            background-color: white;
+            /* Changez la couleur du fond de la barre de navigation à blanc */
+            position: fixed;
+            width: 100%;
+            top: 20px;
+            /* Ajout de la marge supérieure */
+            left: 0;
+            z-index: 999;
+            padding: 20px 0;
+        }
+        .titre{
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .card-img-small {
+            max-width: 60px;
+            /* Ajustez la valeur selon vos besoins */
+            height: auto;
+            margin: 0 auto;
+            /* Pour centrer l'image horizontalement */
+        }
+
+        .small-text {
+            font-size: 15px;
+            /* Ajuster la taille du texte */
+            text-align: center;
+        }
+
+        .card-img-center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+
+        .spacer1 {
+            height: 70px;
+            /* Hauteur de l'espace */
+            background-color: white;
+            /* Change to white */
+        }
+        .card:hover{
+            border: 1px rgba(201, 179, 57, 0.562) solid;
+           
+            
+        }
+        .card{
+            border: 2px rgba(126, 112, 31, 0.562) solid;
+        }
+    /* Style de la section des témoignages */
+.testimonials {
+    background-color: #f9f9f9; /* Couleur de fond */
+    padding: 50px 0; /* Espacement intérieur */
+    text-align: center; /* Centrer le contenu */
+    display: flex; /* Utiliser le modèle flexbox pour aligner les témoignages horizontalement */
+    justify-content: center; /* Centrer horizontalement les témoignages */
+    flex-wrap: wrap; /* Permettre aux témoignages de s'aligner sur plusieurs lignes si nécessaire */
+}
+
+.testimonials h2 {
+    font-size: 24px; /* Taille de la police du titre */
+    color: #333; /* Couleur du texte du titre */
+    margin-bottom: 20px; /* Espacement en bas du titre */
+}
+
+/* Style des témoignages individuels */
+.testimonial {
+    max-width: 300px; /* Largeur maximale du témoignage */
+    margin: 10px; /* Espacement entre les témoignages */
+    padding: 20px; /* Espacement intérieur du témoignage */
+    background-color: #fff; /* Couleur de fond du témoignage */
+    border-radius: 5px; /* Coins arrondis */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Ombre légère */
+    text-align: center; /* Centrer le texte horizontalement */
+}
+
+.testimonial img {
+    width: 100px; /* Largeur de l'image du client */
+    height: 100px; /* Hauteur de l'image du client */
+    border-radius: 50%; /* Rendre l'image circulaire */
+    margin: 0 auto 15px; /* Centrer l'image et ajouter un espacement en bas */
+}
+
+.testimonial-text {
+    font-size: 16px; /* Taille de la police du texte du témoignage */
+    color: #666; /* Couleur du texte du témoignage */
+    margin-bottom: 15px; /* Espacement en bas du texte du témoignage */
+}
+
+.testimonial-author {
+    font-size: 14px; /* Taille de la police du nom de l'auteur */
+    color: #888; /* Couleur du nom de l'auteur */
+}
+
+/* Style au survol des témoignages */
+.testimonial:hover {
+    transform: translateY(-5px); /* Léger décalage vers le haut au survol */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2); /* Ombre légère accentuée */
+}
+
+.img_1{
+  border-radius: 50%;
+
+}
+
+/* Ajoutez ces styles CSS à votre feuille de style */
+
+.card.p-3 {
+    transition: transform 0.3s ease-in-out;
+}
+
+.card.p-3:hover {
+    transform: scale(1.05); /* Ajustez la valeur selon vos préférences pour le niveau de zoom au survol */
+}
+
+.img_key{
+    align-items: center;
+    
+}
+
+/* Ajoutez ces styles à votre feuille de style CSS existante */
+
+/* Style des diapositives (slides) */
+.slide {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Ombre légère */
+    transition: transform 0.3s ease; /* Transition pour un effet de glissement */
+    cursor: pointer; /* Curseur de la main au survol */
+    display: flex; /* Rendre les diapositives flexibles */
+    flex-direction: column; /* Empiler les éléments verticalement */
+    justify-content: center; /* Centrer verticalement */
+    align-items: center; /* Centrer horizontalement */
+    padding: 20px; /* Espace intérieur pour le contenu */
+    text-align: center; /* Centrer le texte */
+    font-family: Arial, sans-serif; /* Police de caractères */
+    background-color: #fff; /* Couleur de fond */
+    border-radius: 8px; /* Coins arrondis */
+}
+
+.slide:hover {
+    transform: translateY(-5px); /* Effet de déplacement vers le haut au survol */
+}
+
+/* Style du titre de la diapositive */
+.slide-title {
+    font-size: 18px; /* Taille de la police du titre */
+    font-weight: bold; /* Gras pour le titre */
+    margin-top: 10px; /* Marge supérieure */
+}
+
+/* Style de la description de la diapositive */
+.slide-description {
+    font-size: 14px; /* Taille de la police de la description */
+    color: #888; /* Couleur de la police de la description */
+    margin-top: 5px; /* Marge supérieure */
+}
+
+
+.main-div {
+    transition: opacity 1.2s ease-in-out;
+    opacity: 1; /* Mettez l'opacité à 1 pour qu'il soit visible lorsque la classe "hidden" est retirée */
+}
+
+.hidden {
+    opacity: 0;
+    
+}
+#apps{
+    background-color:rgba(218, 208, 144, 0.562) ;
+}
+.lien{
+    color: rgba(179, 159, 50, 0.562);
+}
+
+.lien:hover{
+    color: rgb(98, 98, 241);
+
+}
+
+
+.tester{
+    color: rgba(116, 99, 8, 0.89);
+}
+.tester :hover{
+    color: white;
+}
+
+/* Add a black background shadow to the images */
+.testimonial img {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+.banner-area1::before {
+    content: ""; /* Obligatoire pour créer un pseudo-élément */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(104, 103, 103, 1); /* Couleur de l'ombrage en noir avec une opacité de 0.5 */
+    z-index: -1; /* Placez-le en dessous du contenu de la bannière */
+}
+
+.hidden1{
+opacity: 0;
+transition: all 1.5s;
+filter: blur(10px);
+transform: translateX(-100%);
+transition: all 1s;
+}
+
+.show{
+opacity: 1;
+filter: blur(0);
+transform: translateX(0);
+}
+
+.reveal{
+    position: relative;
+    transform: translateY(150px);
+    opacity: 0;
+    transition: all 1s ease;
+}
+.reveal.active1{
+    transform: translateY(0);
+    opacity: 1;
+}
+.bg{
+    background-color:  rgba(252, 248, 237, 0.89);
+}
+
+
+
+
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <!-- <div class="preLoader">
+        <div class="preload-inner">
+            <div class="sk-cube-grid">
+                <div class="sk-cube sk-cube1"></div>
+                <div class="sk-cube sk-cube2"></div>
+                <div class="sk-cube sk-cube3"></div>
+                <div class="sk-cube sk-cube4"></div>
+                <div class="sk-cube sk-cube5"></div>
+                <div class="sk-cube sk-cube6"></div>
+                <div class="sk-cube sk-cube7"></div>
+                <div class="sk-cube sk-cube8"></div>
+                <div class="sk-cube sk-cube9"></div>
+            </div>
+        </div>
+    </div> -->
+    <!-- End Of Preloader -->
+
+    <!-- Main header -->
+    <header class="header">
+        <!-- Start Header Navbar-->
+        <div class="main-header">
+            <div class="main-menu-wrap">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-xl-3 col-lg-3 col-md-4 col-6">
+                            
+                            <!-- Logo -->
+                            <div class="logo">
+                                <a href="index.html">
+                                    <img src="assets/img/icf logo.png" style="    height: 56px;" data-rjs="2"
+                                        alt="jironis">
+                                </a>
+                            </div>
+                            <!-- End of Logo -->
+                        </div>
+                        <div class="col-xl-6 col-lg-6 col-md-4 col-6 menu-button">
+                            <div class="menu--inner-area clearfix">
+                                <div class="menu-wraper">
+                                    <nav>
+                                        <!-- Header-menu -->
+                                        <div class="header-menu dosis" style="display: flex;">
+                                            <ul>
+                                                <li class="active"><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                                                <li><a href="NotreSolution.html"><i class="fas fa-cogs"></i> Notre Solution</a></li>
+                                                <!-- You can add more list items with icons here -->
+                                                <li><a href="Contactez-nous.html"><i class="fas fa-envelope"></i> Contactez-nous</a></li>
+                                            </ul>
+                                            
+                                        </div>
+                                        <!-- End of Header-menu -->
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-5 d-md-block d-none">
+                            <div class="urgent-call text-right">
+                                <a href="#devis" class="btn"
+
+                                    style="border-radius: 25px; border: 2px solid rgba(240, 214, 67, 0.562);">Demander un devis</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Header Navbar-->
+    </header>
+    <!-- End of Main header -->
+
+    <!-- home banner area -->
+    <div class="banner-area-inner">
+        <div class="banner-inner-area banner-area1" style="background-image: url('bkg1.jpeg');  background-size: cover;   -webkit-filter : contrast(20%); /* Chrome, Safari, Opera */
+        filter : contrast(90%);
+        background-repeat: no-repeat; /* Prevents the image from repeating */
+        background-position: center center;">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 animate__animated animate__fadeInLeft">
+                        <!-- banner text -->
+                        <div class="banner-text-inner container">
+                            <div class="banner-shape-wrap container">
+                                <div class="banner-shape-inner">
+                                    <img src="assets/img/banner/shaps1.png" alt=""
+                                        class='shape shape1 rotate3d'>
+                                
+                                    <img src="assets/img/banner/shaps3.png" alt=""
+                                        class='shape shape3 rotate-2d'>
+                                    
+
+                                    <img src="assets/img/banner/shaps6.png" alt=""
+                                        class='shape shape6 rotate-2d'>
+                                    <img src="assets/img/banner/shaps7.png" alt=""
+                                        class='shape shape7 rotate3d'>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <h3 class="with-divider" style="color: #ada658; font-family: cursive; margin-top: -10%;">Optimisez votre expérience immobilière avec <b>ICFImmobilier</b> </h3>
+                                <p class="p">Notre plateforme est conçue pour vous aider à vendre votre propriété de manière simple et efficace. Nous mettons à votre disposition les outils nécessaires pour atteindre vos objectifs immobiliers avec succès.</p>
+                                <a href="#propriété" class="btn" style="color: #999355;">Découvrir nos propriétés</a>
+                                <a href="Contactez-nous.html" style="color: #353434;" class="btn">Contactez-nous</a>
+                            </div>
+                            
+                            
+                            <!-- banner text -->
+                        </div>
+                        <!-- <div class="col-lg-5 offset-lg-1 col-md-4 offse-xl-2">
+                        
+                        <div class="banner-image">
+                            <img src="assets/img/banner/mockup.png" alt="">
+                        </div>
+                      
+                    </div> -->
+                    </div>
+                    <div class="col-md-6 animate__animated animate__fadeInRight">
+                        <img src="Key.png" alt="" width="500" height="500" style="margin-top: -5%;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End of home banner area -->
+
+    <div class="container mt-5 animate__animated animate__flipInX">
+        <h4 class="titre">Nos Services pour Vous Aider à Vendre</h4>
+        <div class="row justify-content-center">
+            <div class="hidden1 col-md-4 mb-4">
+                <div class="card p-3 h-100" style="border-left: 3px solid #de703c; box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); ">
+                    <img src="Groupe 270.svg" class="card-img-top card-img-small" alt="Image 1">
+                    <div class="card-body d-flex flex-column justify-content-center align-items-center">
+                        <h5>Vente de Propriétés</h5>
+                        <p class="card-text small-text">Confiez-nous la vente de votre propriété et maximisez vos chances de succès. Nous vous aidons à vendre au meilleur prix.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden1 col-md-4 mb-4">
+                <div class="card p-3 h-100" style="border-left: 3px solid #de703c; box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); ">
+                    <img src="Groupe 271.svg" class="card-img-top card-img-small" alt="Image 2">
+                    <div class="card-body d-flex flex-column justify-content-center align-items-center">
+                        <h5>Évaluation Gratuite</h5>
+                        <p class="card-text small-text">Obtenez une évaluation gratuite de la valeur de votre propriété. Notre expertise vous aidera à fixer le prix idéal.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden1 col-md-4 mb-4">
+                <div class="card p-3 h-100" style="border-left: 3px solid #de703c; box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); ">
+                    <img src="Groupe 272.svg" class="card-img-top card-img-small" alt="Image 2">
+                    <div class="card-body d-flex flex-column justify-content-center align-items-center">
+                        <h5>Marketing Immobilier</h5>
+                        <p class="card-text small-text">Optimisez la visibilité de votre propriété auprès des acheteurs potentiels grâce à nos stratégies de marketing immobilier avancées.</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    
+    
+    <!-- ************************************************************************************** -->
+    <!-- interact user -->
+    <section class="bg-2 pt-130 pb-130" id="apps">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <!-- Contenu pour l'agence immobilière -->
+                    <div class="hidden1 user-interact-inner animate__animated animate__fadeInDownBig">
+                        <h3 class="with-divider">Vendez Votre Propriété avec Nous</h3>
+                        <p>Confiez-nous la vente de votre propriété et maximisez vos chances de succès. Chez Agence Immobilière ICF, nous sommes dévoués à vous aider à réaliser une vente rapide et efficace.</p>
+                        <p>Que vous souhaitiez vendre une maison, un appartement ou un espace commercial, notre site web vous accompagnera à chaque étape du processus.</p>
+    
+                        <a href="/vendre" class="btn" style="color: black;">Tester l'application en ligne</a>
+                    </div>
+                    <!-- Fin du contenu pour l'agence immobilière -->
+                </div>
+                <div class="col-md-6">
+                    <img src="home1.png" alt="Propriété" class="img_1 hidden1" width="500" height="500">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- interact user -->
+    
+    <!-- interact user -->
+    <section class="pt-130 pb-130" style="height: 1000px;" id="propriété">
+        <h4 class="titre">Découvrez Votre Futur Chez Nous</h4>
+        <div class="container">
+            <div class="row">
+                <div  class="reveal col-md-12">
+                    <div style="box-shadow: 3px 3px rgba(177, 157, 48, 0.562), -1em 0 .4em rgba(177, 157, 48, 0.562); " class="bg card mb-4 slide">
+                        <div class="row g-0" >
+                            <div class="col-md-4 card-img-center">
+                                <i class="fas fa-home fa-3x" style="color: rgba(177, 157, 48, 0.562); "></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="slide-title">Explorez Nos Propriétés Exclusives</h5>
+                                    <p class="card-text small-text slide-description">Parcourez notre sélection de propriétés exclusives qui répondront aux besoins de vos futurs acheteurs.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div  class="reveal col-md-12">
+                    <div style="box-shadow: 3px 3px rgba(177, 157, 48, 0.562), -1em 0 .4em rgba(177, 157, 48, 0.562); " class="bg card mb-4 slide">
+                        <div class="row g-0"  >
+                            <div class="col-md-4 card-img-center">
+                                <i class="fas fa-key fa-3x" style="color: rgba(177, 157, 48, 0.562); "></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="slide-title">La Clé de Votre Succès</h5>
+                                    <p class="card-text small-text slide-description">Confiez-nous la vente de votre propriété et obtenez les clés d'une transaction réussie.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div  class="reveal col-md-12">
+                    <div style="box-shadow: 3px 3px rgba(177, 157, 48, 0.562), -1em 0 .4em rgba(177, 157, 48, 0.562); " class="bg card mb-4 slide">
+                        <div class="row g-0">
+                            <div class="col-md-4 card-img-center">
+                                <i class="fas fa-map-marker-alt fa-3x" style="color: rgba(177, 157, 48, 0.562); "></i>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="card-body">
+                                    <h5 class="slide-title">Emplacements Stratégiques</h5>
+                                    <p class="card-text small-text slide-description">Découvrez nos propriétés idéalement situées pour attirer l'attention de futurs acheteurs.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- interact user -->
+    <!-- interact user -->
+    <section class="bg-2 pt-120 pb-120">
+        <div class="container" >
+            <div class="row" >
+                <div class="col-lg-7 col-sm-7">
+                    <!-- user interact image -->
+                    <div class="user-interact-image" style="text-align: center;">
+                        <img src="Key.png" class="img_key hidden1" width="500" height="500" style="margin: 0 auto;">
+                    </div>
+                    
+                    <!-- End of user interact image -->
+                </div>
+                <div class="col-lg-5 col-sm-5" class="hidden1">
+                 
+                    <!-- user interact text -->
+                    <div class="hidden1 user-interact-inner animate__animated animate__fadeInDownBig user-interact-inner" >
+                        <h4 class="with-divider">Votre Partenaire pour Vendre Vos Propriétés</h4>
+                        <p>Notre plateforme immobilier est là pour vous aider à vendre vos propriétés de manière efficace et rentable.</p>
+                        <p>Que vous soyez propriétaire d'une maison, d'un appartement ou d'un espace commercial, notre site web offre une plateforme pour mettre en valeur vos biens et attirer des acheteurs potentiels.</p>
+                        <p>Nous mettons à votre disposition notre expérience et notre expertise en marketing immobilier pour vous aider à conclure des transactions réussies.</p>
+                        <a href="/vendre" class="btn" style="color: rgb(54, 54, 54);">Tester l'application en ligne</a>
+                    
+                    </div>
+                    <!--End of user interact text -->
+                </div>
+            </div>
+        </div>
+    </section>
+   <div class="container">
+    <div>
+        <h3 class="with-divider" style="padding: 20px;">Qui Sommes-Nous?</h3>
+    </div>
+    <div  class="row main-div hidden" style="
+        display: flex;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        border-left: 3px solid rgba(201, 179, 57, 0.562);
+        padding: 20px;
+       
+        transition: opacity 0.4s ease, transform 0.4s ease;
+    ">
+        <div class="col-md-6">
+            <!-- user interact text -->
+            <table class="table" style="font-size: 15px;">
+                <p><strong>Avec Nous</strong></p>
+                <tbody>
+                    <tr>
+                        <td><span><img src="accept.png" width="20" height="20"></span> Expertise Immobilière</td>
+                        <td><span><img src="accept.png" width="20" height="20"></span> Large Réseau de Propriétés</td>
+                    </tr>
+                    <tr>
+                        <td><span><img src="accept.png" width="20" height="20"></span> Conseils Personnalisés</td>
+                        <td><span><img src="accept.png" width="20" height="20"></span> Transactions Transparentes</td>
+                    </tr>
+                    <tr>
+                        <td><span><img src="accept.png" width="20" height="20"></span> Satisfaction Clientèle</td>
+                        <td><span><img src="accept.png" width="20" height="20"></span> Suivi Post-Achat</td>
+                    </tr>
+                    <tr>
+                        <td><span><img src="accept.png" width="20" height="20"></span> Prix Forfaitaire, Tout En Un</td>
+                    </tr>
+                </tbody>
+            </table>
+            <!--End of user interact text -->
+        </div>
+        <div class="col-md-6 main-div" style="
+            border-left: 3px solid red;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease; /* Ajoutez la transition ici */
+        ">
+            <!-- user interact text -->
+            <table class="table" style="font-size: 15px;">
+                <p><strong>Sans Nous</strong></p>
+                <tbody>
+                    <tr>
+                        <td><span><img src="incorrect.png" width="20" height="20"></span> Recherche Fastidieuse</td>
+                        <td><span><img src="incorrect.png" width="20" height="20"></span> Risques Inconnus</td>
+                    </tr>
+                    <tr>
+                        <td><span><img src="incorrect.png" width="20" height="20"></span> Temps Perdu</td>
+                        <td><span><img src="incorrect.png" width="20" height="20"></span> Frais Cachés</td>
+                    </tr>
+                    <tr>
+                        <td><span><img src="incorrect.png" width="20" height="20"></span> Incertitude</td>
+                        <td><span><img src="incorrect.png" width="20" height="20"></span> Regrets Potentiels</td>
+                    </tr>
+                    <tr>
+                        <td><span><img src="incorrect.png" width="20" height="20"></span> Coûts Administratifs.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <!--End of user interact text -->
+        </div>
+    </div>
+</div>
+
+    
+
+<!--
+            <div class="col-md-6" style="border-left: 3px solid red; box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);">
+                <div class="spacer1"></div>
+                <table class="table" style="font-size: 15px;">
+                    <p style="margin-top: -10%;"><strong>Sans nous</strong></p>
+                    <tbody>
+                        <tr>
+                            <td><span><img src="incorrect.png" width="20" height="20"></span> Recherche fastidieuse</td>
+                            <td><span><img src="incorrect.png" width="20" height="20"></span> Risques inconnus</td>
+                        </tr>
+                        <tr>
+                            <td><span><img src="incorrect.png" width="20" height="20"></span> Temps perdu</td>
+                            <td><span><img src="incorrect.png" width="20" height="20"></span> PFrais cachés</td>
+                        </tr>
+                        <tr>
+                            <td><span><img src="incorrect.png" width="20" height="20"></span> Incertitude</td>
+                            <td><span><img src="incorrect.png" width="20" height="20"></span> Regrets potentiels</td>
+                        </tr>
+                        <tr>
+                            <td><span><img src="incorrect.png" width="20" height="20"></span> Charges administratives et techniques</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    -->
+    
+
+    <section class="contact-message">
+        <div class="container">
+            <div class="row">
+                <div class="hidden1 user-interact-inner animate__animated animate__fadeInDownBig col-md-6 text-left">
+                      
+                    <h2 class="with-divider">Merci de nous avoir contactés !</h2>
+                    <p>Nous sommes ravis de vous avoir à bord.</p>
+                    <p>Notre équipe dévouée est prête à répondre à toutes vos questions et à vous offrir le meilleur service possible.</p>
+                    <p>Nous croyons en la satisfaction de nos clients et nous sommes impatients de travailler avec vous pour atteindre vos objectifs.</p>
+                    <p>N'hésitez pas à nous contacter à tout moment si vous avez besoin d'aide ou d'informations supplémentaires.</p>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="Contactus.jpg" class="hidden1" alt="Image de satisfaction" style="max-width: 100%;">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    
+
+   <div class="spacer"></div>
+
+    <footer class="footer">
+        <div class="footerbg">
+            <img src="assets/img/footer-bg.png" alt="">
+        </div>
+        <div class="footer-top pt-120 pb-110">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-sm-6">
+                        <!-- footer widget -->
+                        <div class="footer-widget">
+                            <div class="footer-logo">
+                                <a href="index.html" style="display: flex;
+                                flex-direction: column;
+                                flex-wrap: wrap;
+                                justify-content: space-around;
+                                align-content: center;
+                            "><img src="assets/img/icf logo.png" alt="" style="height: 40px;"></a>
+                            </div>
+                            <p>Notre équipe a une fondation de plus de 9 ans d’expérience dans le domaine du développement des logiciels de gestion et des intégrations avec les passerelles de paiement.<br> Rue Al azhari 1 ère étage, bureau N 4, Marrakech
+                                40000 Maroc.
+                            </p>
+                            <!-- footer social area -->
+                            <div class="footer-social-area">
+                                <ul class="social-icons social-icons-light nav">
+                                    <li><a href="#" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fab fa-google-plus"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+                                </ul>
+                            </div>
+                            <!-- End of footer social area -->
+                        </div>
+                        <!--End of footer widget -->
+                    </div>
+
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="footer-widget">
+                            <!-- widget header -->
+                            <div class="widget-header">
+                                <h5>Notre Adresse</h5>
+                            </div>
+                            <!-- widget header -->
+                            <div class="widget-body">
+                                <ul class="address-list">
+                                    <li>
+                                        <span><i class="fa  fa-phone-square"></i></span> 05 25 06 71 14
+                                    </li>
+                                    <li>
+                                        <span><i class="fa  fa-envelope"></i></span> contact@icf.ma
+                                    </li>
+                                    <li><span><i class="fas fa-globe"></i></span> www.icf.ma.</li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="footer-widget">
+                            <div class="widget-body">
+                                <div class="twetter-post-inner">
+                                    <div class="footer-post-details">
+                                        @Layerdrops Take your web design to new heights with jironix. <br><a class="lien" href="http://yhdj58.tp8/JK">http://yhdj58.tp8/JK</a>
+                                    </div>
+                                    <div class="twetter-post">
+                                        <span><i class="fab fa-twitter" style="color: rgb(123, 123, 250);"></i></span> Jironis - Nov 23, 2018
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom" style="background-color: rgba(206, 189, 95, 0.904);">
+            <div class="footer-text text-center">
+                <p style="margin-left: 40%;">© copyright 2023 <a href="https://icfgestion.com/" style="color:rgb(145, 58, 58);">ICFGESTION</a></p>
+            </div>
+        </div>
+
+    </footer>
+
+
+    
+    <!-- back to top -->
+    <div class="back-to-top">
+        <a href="#"><i class="fa fa-chevron-up"></i></a>
+    </div>
+    <!-- back to top -->
+
+
+    <!-- JS Files -->
+    <!-- ==== JQuery 3.3.1 js file==== -->
+    <script src="assets/js/jquery-3.3.1.min.js"></script>
+
+    <!-- ==== Bootstrap js file==== -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ==== JQuery Waypoint js file==== -->
+    <script src="assets/plugins/waypoints/jquery.waypoints.min.js"></script>
+
+    <!-- ==== Parsley js file==== -->
+    <script src="assets/plugins/parsley/parsley.min.js"></script>
+
+    <!-- ==== parallax js==== -->
+    <script src="assets/plugins/parallax/parallax.js"></script>
+
+    <!-- ==== Owl Carousel js file==== -->
+    <script src="assets/plugins/owl-carousel/owl.carousel.min.js"></script>
+
+    <!-- ==== Menu  js file==== -->
+    <script src="assets/js/menu.min.js"></script>
+
+    <!-- ===video popup=== -->
+    <script src="assets/plugins/Magnific-Popup/jquery.magnific-popup.min.js"></script>
+
+    <!-- ====Counter js file=== -->
+    <script src="assets/plugins/waypoints/jquery.counterup.min.js"></script>
+
+    <!-- ==== Script js file==== -->
+    <script src="assets/js/scripts.js"></script>
+
+    <!-- ==== Custom js file==== -->
+    <script src="assets/js/custom.js"></script>
+
+<script>
+    // Sélectionnez l'élément principal à partir du DOM
+const mainDiv = document.querySelector('.main-div');
+
+// Fonction pour vérifier si l'élément est visible dans la fenêtre
+function isElementInViewport(el) {
+    const rect = el.getBoundingClientRect();
+    return (
+        rect.top >= 0 &&
+        rect.left >= 0 &&
+        rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+        rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+    );
+}
+
+// Fonction pour gérer le défilement
+function handleScroll() {
+    if (isElementInViewport(mainDiv)) {
+        mainDiv.classList.remove('hidden');
+    }
+}
+
+// Ajoutez un écouteur d'événement pour gérer le défilement
+window.addEventListener('scroll', handleScroll);
+
+// Assurez-vous d'appeler handleScroll() une fois au chargement de la page pour gérer l'état initial
+handleScroll();
+const observer = new IntersectionObserver((entries) =>{
+    entries.forEach((entry) =>{
+        console.log(entry)
+        if(entry.isIntersecting){
+            entry.target.classList.add('show')
+        }else{
+            entry.target.classList.remove('show')
+        }
+    });
+});
+const hiddenElement = document.querySelectorAll('.hidden1');
+hiddenElement.forEach((el)=>observer.observe(el))
+
+window.addEventListener('scroll' , reveal);
+function reveal(){
+    var reveals = document.querySelectorAll('.reveal')
+
+    for(var i=0 ; i<reveals.length; i++){
+var windowheight = window.innerHeight;
+var revealTop = reveals[i].getBoundingClientRect().top;
+var revealpoint = 150;
+if(revealTop < windowheight-revealpoint){
+    reveals[i].classList.add('active1')
+}else{
+    reveals[i].classList.remove('active1')
+}
+    }
+}
+
+</script>
+
+</body>
+
+</html>

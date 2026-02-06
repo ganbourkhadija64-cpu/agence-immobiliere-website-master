@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+    <!-- Forme du logo (par exemple, une bulle de dialogue) -->
+    <circle cx="50" cy="50" r="40" fill="rgba(201, 179, 57, 0.562)" />
+    
+    <!-- Icône de marketing (par exemple, une flèche vers le haut) -->
+    <path d="M50 25L75 50 60 50 60 75 40 75 40 50 25 50z" fill="#ffffff" />
+    
+</svg>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Document Title -->
+    <title>Notre Solution</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/png" href="favicon1.png">
+
+    <!-- CSS Files -->
+    <!--==== Google Fonts ====-->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700" rel="stylesheet">
+
+    <!--==== Bootstrap css file ====-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!--==== Font-Awesome css file ====-->
+    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+
+    <!-- Owl Carusel css file -->
+    <link rel="stylesheet" href="assets/plugins/owl-carousel/owl.carousel.min.css">
+
+    <!-- ====video poppu css==== -->
+    <link rel="stylesheet" href="assets/plugins/Magnific-Popup/magnific-popup.css">
+
+    <!--==== Style css file ====-->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--==== Responsive css file ====-->
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!--==== Custom css file ====-->
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <!--==== Animation ====-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+   <style>
+        .card-img-small {
+            max-width: 100px; /* Ajustez la valeur selon vos besoins */
+            height: auto;
+            margin: 0 auto; /* Pour centrer l'image horizontalement */
+        }
+        .small-text {
+            font-size: 12px; /* Ajuster la taille du texte */
+            text-align: center;
+        }
+        .spacer {
+            height: 50px; /* Hauteur de l'espace */
+            background-color: white; /* Change to white */
+        }
+        .with-divider::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 5px;
+            background-color: rgba(201, 179, 57, 0.562); /* Couleur de la barre */
+            margin-top: 10px;
+        }
+        .main-menu-wrap {
+            background-color: white; /* Changez la couleur du fond de la barre de navigation à blanc */
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 999;
+        }
+        .container {
+            padding: 10px;
+        }
+
+        /* Style pour l'ombre autour des icônes */
+.card_1 {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3); /* Ajoute une ombre aux icônes */
+}
+/* Style pour l'ombre autour des icônes */
+.card_1 {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3); /* Ajoute une ombre aux icônes par défaut */
+    transition: all 0.3s ease; /* Ajoute une transition douce pour les changements d'apparence */
+}
+
+/* Style pour l'effet hover */
+.card_1:hover {
+    transform: scale(1.1); /* Agrandit la taille de l'icône au survol */
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5); /* Ajoute une ombre plus grande au survol */
+}
+
+.active{
+            font-weight: italic;
+        }
+        .active::after {
+            content: "";
+            display: block;
+            width: 40px;
+            height: 5px;
+            background-color: rgba(240, 214, 67, 0.562);
+            /* Couleur de la barre */
+           
+            
+        }
+
+        .lien{
+    color: rgba(179, 159, 50, 0.562);
+}
+
+.lien:hover{
+    color: rgb(98, 98, 241);
+
+}
+    </style>
+    
+</head>
+
+<body>
+    <!-- Preloader -->
+    <!-- <div class="preLoader">
+        <div class="preload-inner">
+            <div class="sk-cube-grid">
+                <div class="sk-cube sk-cube1"></div>
+                <div class="sk-cube sk-cube2"></div>
+                <div class="sk-cube sk-cube3"></div>
+                <div class="sk-cube sk-cube4"></div>
+                <div class="sk-cube sk-cube5"></div>
+                <div class="sk-cube sk-cube6"></div>
+                <div class="sk-cube sk-cube7"></div>
+                <div class="sk-cube sk-cube8"></div>
+                <div class="sk-cube sk-cube9"></div>
+            </div>
+        </div>
+    </div> -->
+    <!-- End Of Preloader -->
+
+    <!-- Main header -->
+    <header class="header">
+        <!-- Start Header Navbar-->
+        <div class="main-header">
+            <div class="main-menu-wrap">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-xl-3 col-lg-3 col-md-4 col-6">
+                            <!-- Logo -->
+                            <div class="logo">
+                                <a href="index.html">
+                                    <img src="assets/img/icf logo.png" style="    height: 56px;" data-rjs="2" alt="jironis">
+                                </a>
+                            </div>
+                            <!-- End of Logo -->
+                        </div>
+                        <div class="col-xl-6 col-lg-6 col-md-4 col-6 menu-button">
+                            <div class="menu--inner-area clearfix">
+                                <div class="menu-wraper">
+                                    <nav>
+                                        <!-- Header-menu -->
+                                        <div class="header-menu dosis">
+                                            <ul>
+                                                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                                                <li class="active"><a href="NotreSolution.html"><i class="fas fa-cogs"></i> Notre Solution</a></li>
+                                                <!-- You can add more list items with icons here -->
+                                                <li><a href="Contactez-nous.html"><i class="fas fa-envelope"></i> Contactez-nous</a></li>
+                                            </ul>
+                                            
+                                        </div>
+                                        <!-- End of Header-menu -->
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-5 d-md-block d-none">
+                            <div class="urgent-call text-right">
+                                <a href="#devis" class="btn" style="border-radius: 25px; border: 2px solid rgba(240, 214, 67, 0.452);">Demander un devis</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Header Navbar-->
+    </header>
+    <!-- End of Main header -->
+<div style="    position: relative;
+top: 120PX;">
+        <!-- Div sous l'en-tête -->
+        <div style="background-color: rgba(206, 189, 95, 0.904); color: aliceblue;">
+            <div class="container">
+              <a style="color:rgba(126, 84, 29, 0.904) ;" href="index.html"><p>Accueil </a>/ <strong>Notre Solution</strong></p>
+              <h3 style="color: aliceblue;">Notre Solution</h3>
+            </div>
+            <div class="spacer"></div>
+        </div>
+    
+        <div class="container mt-5 mb-5">
+            <div class="row">
+                <div class="col-md-6 animate__animated animate__backInLeft">
+                    <div class="spacer"></div><div class="spacer"></div>
+                    <h3 class="with-divider">Qui sommes-nous?</h3>
+                    <p>ICFImmobilier est bien plus qu'une PUISSANTE plateforme immobilière. C'est votre partenaire dédié pour la vente réussie de votre propriété. Notre mission est de vous fournir les outils et les ressources nécessaires pour vendre votre bien immobilier de manière efficace et sans tracas.</p>
+                </div>
+                <div class="col-md-6 animate__animated animate__backInRight">
+                    <img src="agence.png" height="500" width="500" class="img-fluid" alt="Image d'une maison">
+                </div>
+            </div>
+        </div>
+             
+        
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-md-12">
+                    <h5 class="text-center">Votre partenaire immobilier de confiance</h5>
+                    <hr class="mx-auto" style="width: 80px; height: 5px; background-color: rgba(240, 214, 67, 0.452); margin-top: 10px;">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <p class="text-center">Notre plateforme immobilière est engagée à vous aider à trouver la maison de vos rêves. Notre objectif est de vous accompagner tout au long du processus d'achat, de vente ou de location de biens immobiliers pour que vous puissiez réaliser vos objectifs en toute confiance.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container mt-5">
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-4">
+                    <div class="card_1 card p-3 h-100">
+                        <img src="Groupe 270.svg" class="card-img-top card-img-small" alt="Image 1">
+                        <div class="card-body text-center">
+                            <p class="card-text small-text">Large sélection de propriétés</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card_1 card p-3 h-100">
+                        <img src="cle.svg" class="card-img-top card-img-small" alt="Image 2">
+                        <div class="card-body text-center">
+                            <p class="card-text small-text">Aide à la recherche du logement idéal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card_1 card p-3 h-100">
+                        <img src="empla.svg" class="card-img-top card-img-small" alt="Image 3">
+                        <div class="card-body text-center">
+                            <p class="card-text small-text">Des emplacements stratégiques</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</div>
+        
+    <div class="spacer"></div>
+    <div class="spacer"></div>
+    <div class="spacer"></div>
+    <div class="container">
+        <div class="row">
+            <h4 class="with-divider" style="text-align: center;">Nos Tarifs</h4>
+        </div>
+        <div>
+            <table class="table" style="text-align: center;">
+                <thead>
+                    <tr>
+                        <td class="">
+                            <h4>- Options de Tarification</h4>
+                        </td>
+                        <td><span style="display: block; width: 100%; background-color: #008e7c; color: aliceblue; padding: 7px 10px;">Forfait Immobilier</span></td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tarif mensuel</td>
+                        <td>
+                            <span><strong>A partir de 990 DHS*</strong></span>
+                            <span>TTC/MOIS</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Publication de propriétés illimitées</td>
+                        <td><img src="checked.png" alt="" width="40" height="40"></td>
+                    </tr>
+                    <tr>
+                        <td>Gestion de la base de données</td>
+                        <td><img src="checked.png" alt="" width="40" height="40"></td>
+                    </tr>
+                    <tr>
+                        <td>Mise en avant des propriétés</td>
+                        <td><img src="checked.png" alt="" width="40" height="40"></td>
+                    </tr>
+                    <tr>
+                        <td>Assistance dédiée aux propriétaires</td>
+                        <td><img src="checked.png" alt="" width="40" height="40"></td>
+                    </tr>
+                    <tr>
+                        <td>Annonces Premium</td>
+                        <td><img src="checked.png" alt="" width="40" height="40"></td>
+                    </tr>
+                    <tr>
+                        <td><small>*Tarif de base. Des options personnalisées sont disponibles.</small></td>
+                        <td><button class="btn banner-text-inner">Découvrir les options</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+
+
+
+
+
+
+        
+</div>
+
+
+<div class="spacer"></div>
+
+    <footer class="footer">
+        <div class="footerbg">
+            <img src="assets/img/footer-bg.png" alt="">
+        </div>
+        <div class="footer-top pt-120 pb-110">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-sm-6">
+                        <!-- footer widget -->
+                        <div class="footer-widget">
+                            <div class="footer-logo">
+                                <a href="index.html" style="display: flex;
+                                flex-direction: column;
+                                flex-wrap: wrap;
+                                justify-content: space-around;
+                                align-content: center;
+                            "><img src="assets/img/icf logo.png" alt="" style="height: 40px;"></a>
+                            </div>
+                            <p>Notre équipe a une fondation de plus de 9 ans d’expérience dans le domaine du développement des logiciels de gestion et des intégrations avec les passerelles de paiement.<br> Rue Al azhari 1 ère étage, bureau N 4, Marrakech
+                                40000 Maroc.
+                            </p>
+                            <!-- footer social area -->
+                            <div class="footer-social-area">
+                                <ul class="social-icons social-icons-light nav">
+                                    <li><a href="#" target="_blank"><i class="fa fa-facebook-f"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fa fa-twitter"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fa fa-google-plus"></i></a></li>
+                                    <li><a href="#" target="_blank"><i class="fa fa-linkedin"></i></a></li>
+                                </ul>
+                            </div>
+                            <!-- End of footer social area -->
+                        </div>
+                        <!--End of footer widget -->
+                    </div>
+
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="footer-widget">
+                            <!-- widget header -->
+                            <div class="widget-header">
+                                <h5>Notre Adresse</h5>
+                            </div>
+                            <!-- widget header -->
+                            <div class="widget-body">
+                                <ul class="address-list">
+                                    <li>
+                                        <span><i class="fa  fa-phone-square"></i></span> 05 25 06 71 14
+                                    </li>
+                                    <li>
+                                        <span><i class="fa  fa-envelope"></i></span> contact@icf.ma
+                                    </li>
+                                    <li><span><i class="fas fa-globe"></i></span> www.icf.ma.</li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="footer-widget">
+                            <div class="widget-body">
+                                <div class="twetter-post-inner">
+                                    <div class="footer-post-details">
+                                        @Layerdrops Take your web design to new heights with jironix. <br><a style="color: rgba(179, 159, 50, 0.562);" href="http://yhdj58.tp8/JK">http://yhdj58.tp8/JK</a>
+                                    </div>
+                                    <div class="twetter-post">
+                                        <span><i class="fab fa-twitter" style="color: rgb(123, 123, 250);"></i></span> Jironis - Nov 23, 2018
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom" style="background-color: rgba(206, 189, 95, 0.904);">
+            <div class="footer-text text-center">
+                <p style="margin-left: 40%;">© copyright 2023 <a href="https://icfgestion.com/" style="color:rgb(145, 58, 58);">ICFGESTION</a></p>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- back to top -->
+    <div class="back-to-top">
+        <a href="#"><i class="fa fa-chevron-up"></i></a>
+    </div>
+    <!-- back to top -->
+
+
+    <!-- JS Files -->
+    <!-- ==== JQuery 3.3.1 js file==== -->
+    <script src="assets/js/jquery-3.3.1.min.js"></script>
+
+    <!-- ==== Bootstrap js file==== -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ==== JQuery Waypoint js file==== -->
+    <script src="assets/plugins/waypoints/jquery.waypoints.min.js"></script>
+
+    <!-- ==== Parsley js file==== -->
+    <script src="assets/plugins/parsley/parsley.min.js"></script>
+
+    <!-- ==== parallax js==== -->
+    <script src="assets/plugins/parallax/parallax.js"></script>
+
+    <!-- ==== Owl Carousel js file==== -->
+    <script src="assets/plugins/owl-carousel/owl.carousel.min.js"></script>
+
+    <!-- ==== Menu  js file==== -->
+    <script src="assets/js/menu.min.js"></script>
+
+    <!-- ===video popup=== -->
+    <script src="assets/plugins/Magnific-Popup/jquery.magnific-popup.min.js"></script>
+
+    <!-- ====Counter js file=== -->
+    <script src="assets/plugins/waypoints/jquery.counterup.min.js"></script>
+
+    <!-- ==== Script js file==== -->
+    <script src="assets/js/scripts.js"></script>
+
+    <!-- ==== Custom js file==== -->
+    <script src="assets/js/custom.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Document Title -->
+    <title>Notre Solution</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/png" href="favicon1.png">
+
+    <!-- CSS Files -->
+    <!--==== Google Fonts ====-->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700" rel="stylesheet">
+
+    <!--==== Bootstrap css file ====-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+
+    <!--==== Font-Awesome css file ====-->
+    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+
+    <!-- Owl Carusel css file -->
+    <link rel="stylesheet" href="assets/plugins/owl-carousel/owl.carousel.min.css">
+
+    <!-- ====video poppu css==== -->
+    <link rel="stylesheet" href="assets/plugins/Magnific-Popup/magnific-popup.css">
+
+    <!--==== Style css file ====-->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!--==== Responsive css file ====-->
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <!--==== Custom css file ====-->
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <!--==== Animation ====-->
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+        .spacer {
+            height: 50px; /* Hauteur de l'espace */
+            background-color:rgba(240, 214, 67, 0.452); /* Change to white */
+        }
+        .spacer1 {
+            height: 50px; /* Hauteur de l'espace */
+            background-color: white; /* Change to white */
+        }
+        /* Style pour le formulaire, à personnaliser selon vos préférences */
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+        body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, rgba(190, 177, 56, 0.692) 40%, white 40%);
+    }
+
+    .container {
+    padding: 10px;
+    }
+
+    form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    margin: 0 auto;
+    }
+    .main-menu-wrap {
+    background-color: white; /* Changez la couleur du fond de la barre de navigation à blanc */
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+.input-div{
+    border: 1px solid #d4d4d4;
+    border-radius: 39px;
+    max-width: 350px;
+    width: 100%;
+    height: 75px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px;
+    position: relative;
+    transition: all .8s;
+}
+.message-div{
+    border: 1px solid #d4d4d4;
+    border-radius: 39px;
+    max-width: 1400px;
+    width: 100%;
+    height: 350px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    padding: 20px;
+    position: relative;
+    transition: all .8s;
+}
+.form-error{
+    position: absolute;
+    bottom: -20px;
+    left: 15px;
+    color: #f00a0a;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.active{
+            font-weight: italic;
+        }
+        .active::after {
+            content: "";
+            display: block;
+            width: 40px;
+            height: 5px;
+            background-color: rgba(177, 157, 48, 0.562);
+            
+            /* Couleur de la barre */
+           
+            
+        }
+
+        .lien{
+    color: rgba(179, 159, 50, 0.562);
+}
+
+.lien:hover{
+    color: rgb(98, 98, 241);
+
+}
+    </style>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js"></script>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <!-- <div class="preLoader">
+        <div class="preload-inner">
+            <div class="sk-cube-grid">
+                <div class="sk-cube sk-cube1"></div>
+                <div class="sk-cube sk-cube2"></div>
+                <div class="sk-cube sk-cube3"></div>
+                <div class="sk-cube sk-cube4"></div>
+                <div class="sk-cube sk-cube5"></div>
+                <div class="sk-cube sk-cube6"></div>
+                <div class="sk-cube sk-cube7"></div>
+                <div class="sk-cube sk-cube8"></div>
+                <div class="sk-cube sk-cube9"></div>
+            </div>
+        </div>
+    </div> -->
+    <!-- End Of Preloader -->
+
+    <!-- Main header -->
+    <header class="header" >
+        <!-- Start Header Navbar-->
+        <div class="main-header">
+            <div class="main-menu-wrap">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-xl-3 col-lg-3 col-md-4 col-6">
+                            <!-- Logo -->
+                            <div class="logo">
+                                <a href="index.html">
+                                    <img src="assets/img/icf logo.png" style="    height: 56px;" data-rjs="2" alt="jironis">
+                                </a>
+                            </div>
+                            <!-- End of Logo -->
+                        </div>
+                        <div class="col-xl-6 col-lg-6 col-md-4 col-6 menu-button">
+                            <div class="menu--inner-area clearfix">
+                                <div class="menu-wraper">
+                                    <nav>
+                                        <!-- Header-menu -->
+                                        <div class="header-menu dosis">
+                                            <ul>
+                                                <li><a href="index.html"><i class="fas fa-home"></i> Accueil</a></li>
+                                                <li ><a href="NotreSolution.html"><i class="fas fa-cogs"></i> Notre Solution</a></li>
+                                                <!-- You can add more list items with icons here -->
+                                                <li class="active"><a href="Contactez-nous.html"><i class="fas fa-envelope"></i> Contactez-nous</a></li>
+                                            </ul>
+                                            
+                                        </div>
+                                        <!-- End of Header-menu -->
+                                    </nav>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-5 d-md-block d-none">
+                            <div class="urgent-call text-right">
+                                <a href="#devis" class="btn" style="border-radius: 25px; border: 2px solid rgba(226, 202, 66, 0.562);">Demander un devis</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Header Navbar-->
+    </header>
+    <!-- End of Main header -->
+<div style="    position: relative;
+top: 120PX; ">
+        <!-- Div sous l'en-tête -->
+        <div style="text-align: center;" >
+            <div class=".spacer1"></div>
+            <div class="container" >
+              <p><h2 style="color: aliceblue;">Contactez-nous</h2></p>
+              <h5 style="color: aliceblue;">Bienvenue chez ICF immobilier, nous sommes impatients de vous compter parmi nos clients.</h5>
+            </div>
+        </div>
+
+        <form action="traitement_formulaire.php" method="post" style="border-radius: 25px; border: 3px solid #ffffff; padding: 30px; margin: 0 auto;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h6><label for="nom_complet">Nom complet</label></h6>
+                        <div class="input-div">
+                            <img src="user_icon.svg" alt="">
+                            <input type="text" placeholder="Nom complet ici ..." id="nom_complet" name="nom_complet" style="border: none; width: 100%;">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <h6><label for="telephone">Téléphone</label></h6>
+                        <div class="input-div">
+                            <div class="input-prefix">
+                                <span id="selected-dial-code"></span>
+                            </div>
+                            <input type="tel" placeholder="Téléphone" id="telephone" name="telephone" style="border: none; width: 100%;">
+                        </div>
+                    </div>
+                </div>
+                
+        <br>
+                <div class="row">
+                    <div class="col-12">
+                        <h6><label for="adresse_email">Adresse e-mail</label></h6>
+                        <div class="input-div" >
+                            <img src="email_icon.svg" alt="">
+                            <input type="email" placeholder="Adresse e-mail" id="adresse_email" name="adresse_email" style="border: none; width: 100%;">
+                            
+                        </div>
+                    </div>
+                </div>
+        <br>
+                <div class="row">
+                    <div class="col-12">
+                        <h6><label for="message">Message</label></h6>
+                        <div class="message-div">
+                            <img src="message.svg" alt="">
+                            <textarea id="message" placeholder=" Votre Message ici ..." name="message" style="border: none; width: 100%;" rows="6"></textarea>
+                            
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- Ajoutez ici le code pour la captcha, si vous en utilisez une -->
+        
+                <div class="row">
+                    <div class="col-12">
+                        <button class="btn" onclick="verifier()">Envoyer</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+        
+        
+
+        <div class="spacer1"></div>
+        
+        <footer class="footer">
+            <div class="footerbg">
+                <img src="assets/img/footer-bg.png" alt="">
+            </div>
+            <div class="footer-top pt-120 pb-110">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6 col-sm-6">
+                            <!-- footer widget -->
+                            <div class="footer-widget">
+                                <div class="footer-logo">
+                                    <a href="index.html" style="display: flex;
+                                    flex-direction: column;
+                                    flex-wrap: wrap;
+                                    justify-content: space-around;
+                                    align-content: center;
+                                "><img src="assets/img/icf logo.png" alt="" style="height: 40px;"></a>
+                                </div>
+                                <p>Notre équipe a une fondation de plus de 9 ans d’expérience dans le domaine du développement des logiciels de gestion et des intégrations avec les passerelles de paiement.<br> Rue Al azhari 1 ère étage, bureau N 4, Marrakech
+                                    40000 Maroc.
+                                </p>
+                                <!-- footer social area -->
+                                <div class="footer-social-area">
+                                    <ul class="social-icons social-icons-light nav">
+                                        <li><a href="#" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                                        <li><a href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="#" target="_blank"><i class="fab fa-google-plus"></i></a></li>
+                                        <li><a href="#" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+                                    </ul>
+                                </div>
+                                <!-- End of footer social area -->
+                            </div>
+                            <!--End of footer widget -->
+                        </div>
+    
+                        <div class="col-lg-3 col-sm-6">
+                            <div class="footer-widget">
+                                <!-- widget header -->
+                                <div class="widget-header">
+                                    <h5>Notre Adresse</h5>
+                                </div>
+                                <!-- widget header -->
+                                <div class="widget-body">
+                                    <ul class="address-list">
+                                        <li>
+                                            <span><i class="fa  fa-phone-square"></i></span> 05 25 06 71 14
+                                        </li>
+                                        <li>
+                                            <span><i class="fa  fa-envelope"></i></span> contact@icf.ma
+                                        </li>
+                                        <li><span><i class="fas fa-globe"></i></span> www.icf.ma.</li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+    
+                        <div class="col-lg-3 col-sm-6">
+                            <div class="footer-widget">
+                                <div class="widget-body">
+                                    <div class="twetter-post-inner">
+                                        <div class="footer-post-details">
+                                            @Layerdrops Take your web design to new heights with jironix. <br><a class="lien" href="http://yhdj58.tp8/JK">http://yhdj58.tp8/JK</a>
+                                        </div>
+                                        <div class="twitter-post">
+                                            <span><i class="fab fa-twitter" style="color: rgb(123, 123, 250);"></i></span> Jironis - Nov 23, 2018
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-text">
+                    <p style="margin-left: 40%;">© copyright 2023 <a href="https://icfgestion.com/" style="color:rgb(145, 58, 58);">ICFGESTION</a></p>
+            
+                </div>
+            </div>
+    
+        </footer>
+    
+        <!-- back to top -->
+        <div class="back-to-top">
+            <a href="#"><i class="fa fa-chevron-up"></i></a>
+        </div>
+        <!-- back to top -->
+    
+    
+        <!-- JS Files -->
+        <!-- ==== JQuery 3.3.1 js file==== -->
+        <script src="assets/js/jquery-3.3.1.min.js"></script>
+    
+        <!-- ==== Bootstrap js file==== -->
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+    
+        <!-- ==== JQuery Waypoint js file==== -->
+        <script src="assets/plugins/waypoints/jquery.waypoints.min.js"></script>
+    
+        <!-- ==== Parsley js file==== -->
+        <script src="assets/plugins/parsley/parsley.min.js"></script>
+    
+        <!-- ==== parallax js==== -->
+        <script src="assets/plugins/parallax/parallax.js"></script>
+    
+        <!-- ==== Owl Carousel js file==== -->
+        <script src="assets/plugins/owl-carousel/owl.carousel.min.js"></script>
+    
+        <!-- ==== Menu  js file==== -->
+        <script src="assets/js/menu.min.js"></script>
+    
+        <!-- ===video popup=== -->
+        <script src="assets/plugins/Magnific-Popup/jquery.magnific-popup.min.js"></script>
+    
+        <!-- ====Counter js file=== -->
+        <script src="assets/plugins/waypoints/jquery.counterup.min.js"></script>
+    
+        <!-- ==== Script js file==== -->
+        <script src="assets/js/scripts.js"></script>
+    
+        <!-- ==== Custom js file==== -->
+        <script src="assets/js/custom.js"></script>
+        
+        <script>
+            function verifier() {
+                var nomComplet = document.getElementById('nom_complet').value;
+                var telephone = document.getElementById('telephone').value;
+                var adresseEmail = document.getElementById('adresse_email').value;
+                var message = document.getElementById('message').value;
+                var champVide = null;
+            
+                if (nomComplet === "") {
+                    champVide = "Nom complet";
+                } else if (telephone === "") {
+                    champVide = "Téléphone";
+                } else if (adresseEmail === "") {
+                    champVide = "Adresse e-mail";
+                } else if (message === "") {
+                    champVide = "Message";
+                }
+            
+                if (champVide !== null) {
+                    alert("Veuillez remplir le champ '" + champVide + "'.");
+                } else {
+                    document.querySelector('form').submit();
+                }
+            }
+            
+            document.addEventListener('DOMContentLoaded', function() {
+                var formulaire = document.querySelector('form');
+                formulaire.addEventListener('submit', function(event) {
+                    event.preventDefault(); // Empêche la soumission par défaut
+                    verifier();
+                });
+            });
+            </script>
+            
+            
+            
+            
+            
+        <script> 
+            
+            const phoneInputField = document.querySelector("#telephone");
+            const phoneInput = window.intlTelInput(phoneInputField, {
+                utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+            });
+        
+            // Fonction pour mettre à jour le code de numérotation lorsque le pays est changé
+            phoneInputField.addEventListener("countrychange", function(event) {
+                const dialCode = phoneInput.getSelectedCountryData().dialCode;
+                document.querySelector("#selected-dial-code").textContent = `+${dialCode}`;
+            });
+        </script>        
+    </body>
+    
+    </html>

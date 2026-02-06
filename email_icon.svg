@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="59" height="59" viewBox="0 0 59 59">
+  <g id="Group_134" data-name="Group 134" transform="translate(-1445 -9238)">
+    <circle id="Ellipse_22" data-name="Ellipse 22" cx="29.5" cy="29.5" r="29.5" transform="translate(1445 9238)" fill="rgb(252, 244, 203)"/>
+    <g id="Icon_feather-mail" data-name="Icon feather-mail" transform="translate(1459.682 9253)">
+      <path id="Path_110" data-name="Path 110" d="M5.241,6H23.168a2.247,2.247,0,0,1,2.241,2.241V21.686a2.247,2.247,0,0,1-2.241,2.241H5.241A2.247,2.247,0,0,1,3,21.686V8.241A2.247,2.247,0,0,1,5.241,6Z" fill="none" stroke="rgba(240, 214, 67, 0.562) " stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+      <path id="Path_111" data-name="Path 111" d="M25.409,9,14.2,16.843,3,9" transform="translate(0 -0.759)" fill="none" stroke="rgba(240, 214, 67, 0.562) " stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
